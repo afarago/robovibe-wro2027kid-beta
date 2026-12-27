@@ -258,8 +258,8 @@ map:
       length: 250
       type: rectangle
       width: 250
-      x: 1000
-      y: 498
+      x: 37
+      y: 25
     - id: Biztonságos terület
       length: 250
       type: rectangle
